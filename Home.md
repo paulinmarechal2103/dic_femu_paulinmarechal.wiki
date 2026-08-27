@@ -1,7 +1,8 @@
-Welcome to the wiki!
+# Welcome to the wiki!
 ---
 
 french wiki [FR](FR)
 ---
 
 english wiki [EN](EN)
+---
