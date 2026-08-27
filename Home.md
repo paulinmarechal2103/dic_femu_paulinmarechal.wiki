@@ -1,1 +1,3 @@
-Welcome to the dic_femu_paulinmarechal wiki!
+Welcome to the wiki!
+french wiki [FR](FR)
+english wiki [EN](EN)
