@@ -1,6 +1,5 @@
 
 # Wiki & Documentation Technique du FEMU Toolbox
-
 ---
 
 ## 1. Présentation Générale et Objectif
@@ -17,21 +16,6 @@ Le framework se découpe en 3 étapes principales :
  - La FEMU.
 
 ---
-
-## 2. Flux de Travail et Architecture du Système
-
-La chaîne de traitement se compose de cinq étapes principales, illustrées ci-dessous :
-
-```mermaid
-flowchart TD
-    Raw["Acquisitions Brutes\n(Fichiers Texte Machine & CSV DIC)"] --> S0["Étape 0 : Extraction de la Force\n(exporter_force_npy)"]
-    Raw --> S1["Étape 1 : Calibration Caméra 2D\n(image_calibration.py)"]
-    S1 --> S2["Étape 2 : Projection des Déplacements DIC\n(dic_importation.py)"]
-    S0 --> S3["Étape 3 : Simulation Éléments Finis\n(FEniCSx / plasticity_simu.py)"]
-    S2 --> S3
-    S3 --> S4["Étape 4 : Optimisation des Paramètres FEMU\n(femu_toolbox.py / SciPy)"]
-    S4 --> Sol["Paramètres Matériaux Identifiés\n(E, sigma_Y, Q, k, etc.)"]
-```
 ### Étape 1 : Calibration de la Caméra 2D
 
 Module : /dic_projection/image_calibration.py.
