@@ -8,12 +8,15 @@ Le FEMU Toolbox est un framework Python, indépendant du solveur, conçu pour id
 
 Le processus d'identification fonctionne en minimisant une fonction coût aux moindres carrés non linéaires, qui mesure l'écart entre les données cinématiques champ complet (les champs de déplacement superficiels expérimentaux mesurés par corrélation d'images numériques) et la réponse mécanique globale (les historiques de force de réaction mesurés par la machine de traction).
 
-La totalité du framework stable se trouve dans le dossier "femu_toolbox". le dossier "OLD" contient tout les fichiers créés pendant le développement de femu_toolbox.
+La totalité du framework stable se trouve dans le dossier "femu_toolbox". le dossier "OLD" contient tout les fichiers créés pendant le développement de femu_toolbox. Les fichiers main_test.py et test_calibration.py sont utilisés dans ce wiki comme exemple de la chaine complète.
+
+Trois fichiers d'exemples supplémentaires sont disponibles dans le dossier femu_toolbox : EXAMPLE_ISOTROPIC.py, EXAMPLE_ORTHOTROPIC.py, EXAMPLE_ISOTROPIC_optimizeBC.py. Ils permettent d'avoir une chaine presque complète de comment utiliser le framework.
 
 Le framework se découpe en 3 étapes principales : 
  - Calibration entre l'espace des images de DIC et l'espace du maillage/de la simulation élément finis.
  - L'importation des donnés de déplacement sur le maillage
  - La FEMU.
+
 
 ---
 ### Étape 1 : Calibration de la Caméra 2D
