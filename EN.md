@@ -9,7 +9,9 @@ The FEMU Toolbox is a solver-independent Python framework designed to identify m
 
 The identification process works by minimizing a nonlinear least-squares cost function, which measures the discrepancy between full-field kinematic data (the experimental surface displacement fields measured by digital image correlation) and the global mechanical response (the reaction force histories measured by the tensile testing machine).
 
-The entire stable framework is located in the "femu_toolbox" folder. The "OLD" folder contains all the files created during the development of femu_toolbox.
+The entire stable framework is located in the "femu_toolbox" folder. The "OLD" folder contains all the files created during the development of femu_toolbox.The files main_test.py and test_calibration.py are used in this wiki as examples of the complete pipeline.
+
+Three additional example files are available in the femu_toolbox folder: EXAMPLE_ISOTROPIC.py, EXAMPLE_ORTHOTROPIC.py, and EXAMPLE_ISOTROPIC_optimizeBC.py. They provide a nearly complete workflow showing how to use the framework.
 
 The framework is divided into 3 main stages:
 - Calibration between the DIC image space and the mesh/finite element simulation space.
